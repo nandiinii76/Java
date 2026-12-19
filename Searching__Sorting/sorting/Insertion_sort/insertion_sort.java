@@ -1,5 +1,4 @@
 import java.util.Arrays;
-
 public class insertion_sort {
     public static void main(String[] args) {
         int[] arr={20,4,86,34,65,98};
