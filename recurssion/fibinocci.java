@@ -1,13 +1,12 @@
-public class fibinocci{
+public class Fibinocci{
     public static void main(String[] args) {
-        System.out.println(fib(6));
-        
+        int ans=Fib(7);
+        System.out.print(ans);
     }
-    public static int fib(int n){
+    public static int Fib(int n){
         if(n<2){
             return n;
         }
-        return fib(n-2)+fib(n-1);
-
+        return Fib(n-1)+Fib(n-2);
     }
 }
