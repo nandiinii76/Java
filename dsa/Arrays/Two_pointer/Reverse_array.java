@@ -7,6 +7,9 @@ public class Reverse_array {
         for(int i=0;i<arr.length;i++){
             arr[i]=sc.nextInt();
         }
+        Reverse(arr);
+    }
+    public static void Reverse(int[] arr){
         int i=0;
         int j=arr.length-1;
         while(i<j){

@@ -7,6 +7,9 @@ public class Palindrome {
         for(int i=0;i<arr.length;i++){
             arr[i]=sc.nextInt();
         }
+        Palindrome(arr);
+    }
+    public static void Palindrome(int[] arr){
         int i=0;
         int j=arr.length-1;
         boolean found=true;
